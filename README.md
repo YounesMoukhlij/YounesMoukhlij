@@ -23,7 +23,7 @@ In parallel, I am a **software engineering student at 1337 (42 Network)**. That 
 
 | Period | Program | Institution |
 |---|---|---|
-| 2025 – Present | **PhD in Materials Physics**: Machine Learning for Battery Materials<br/>Supervisor: Pr. Abdellatif Hasnaoui · Co-supervisor: Dr. Hayat Haouas | LS2ME Laboratory, Polydisciplinary Faculty of Khouribga (FPK), [USMS](https://www.usms.ac.ma/) |
+| 2025 – Present | **PhD in Materials Physics**: Machine Learning for Battery Materials<br/> LS2ME Laboratory, Polydisciplinary Faculty of Khouribga (FPK), [USMS](https://www.usms.ac.ma/) |
 | Nov 2023 – Present | **Software Engineering**: 42 Network curriculum (Common Core + Advanced Cursus) | [1337 Coding School](https://1337.ma), Morocco |
 | 2022 – 2025 | **Master's Degree, Matter and Radiation**: Physics of Materials | Polydisciplinary Faculty of Khouribga (FPK), USMS |
 | 2019 – 2022 | **Bachelor of Science in Physics** | Polydisciplinary Faculty of Khouribga (FPK), USMS |
