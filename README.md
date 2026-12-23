@@ -71,19 +71,16 @@ In parallel, I am a **software engineering student at 1337 (42 Network)**. That 
 <details open>
 <summary><b>Advanced Cursus</b></summary>
 
-**Algorithms, AI & Data**
-- [ft_linear_regression](https://github.com/YounesMoukhlij/ft_linear_regression_42): linear regression from scratch with gradient descent, predicting car prices.
-- [Piscine Python for Data Science](https://github.com/YounesMoukhlij/42-Python-Piscine): Python fundamentals, with an introduction to AI and data science.
-- [Piscine Data Science](https://github.com/YounesMoukhlij/Piscine-Data-Science): fundamentals 
-- [Call Me Maybe](https://github.com/YounesMoukhlij/call-me-maybe): a small language model turns a request into a function call. The program writes the fixed JSON itself, and the model picks only the function name and values, one token at a time, with every invalid token blocked.
-- [Multilayer Perceptron](https://github.com/YounesMoukhlij/Multilayer-Perceptron): a neural network from scratch *(in progress)*.
-
-**DevOps & Network Engineering**
-- [Inception of Things](https://github.com/YounesMoukhlij/Inception-of-Things): Kubernetes with K3s, K3d and Vagrant, including virtual machine provisioning and Ingress.
-- [Cloud-I](https://github.com/YounesMoukhlij/Cloud-I): cloud infrastructure *(in progress)*.
-
-**Full Stack**
-- **red-tetris**: a multiplayer Tetris *(in progress)*.
+| Domain | Project | Stack | Description |
+|---|---|---|---|
+| AI & Data | [ft_linear_regression](https://github.com/YounesMoukhlij/ft_linear_regression_42) | Python | Linear regression from scratch with gradient descent, predicting car prices |
+| AI & Data | [Piscine Python for Data Science](https://github.com/YounesMoukhlij/42-Python-Piscine) | Python, NumPy, pandas | Python fundamentals through NumPy, pandas, matplotlib and OOP |
+| AI & Data | [Piscine Data Science](https://github.com/YounesMoukhlij/Piscine-Data-Science) | PostgreSQL, Docker, Python | An e-commerce dataset taken through the full pipeline: database, cleaning, analysis and ML *(in progress)* |
+| AI & Data | [Call Me Maybe](https://github.com/YounesMoukhlij/call-me-maybe) | Python, LLM | A small language model turns a request into a valid JSON function call, with invalid tokens blocked |
+| AI & Data | [Multilayer Perceptron](https://github.com/YounesMoukhlij/Multilayer-Perceptron) | Python | A neural network built from scratch *(in progress)* |
+| DevOps | [Inception of Things](https://github.com/YounesMoukhlij/Inception-of-Things) | K3s, K3d, Vagrant, Argo CD | Kubernetes clusters on VMs and Docker, with Ingress and continuous deployment |
+| DevOps | [Cloud-I](https://github.com/YounesMoukhlij/Cloud-I/tree/YounesMoukhlij) | Ansible, Docker, nginx, Let's Encrypt | One-command Ansible deployment of a containerized WordPress stack (MariaDB, Redis, phpMyAdmin) to remote servers, with TLS and a firewall |
+| Full Stack | [red-tetris](https://github.com/YounesMoukhlij/red-tetris) | React, Redux, Node.js, Socket.io | Real-time multiplayer Tetris with rooms and penalty lines *(in progress)* |
 
 </details>
 
@@ -106,7 +103,9 @@ In parallel, I am a **software engineering student at 1337 (42 Network)**. That 
 | Area | Tools |
 |---|---|
 | **Research** | Materials physics, solid-state ionics, battery materials, DFT (visualization) |
-| **Machine Learning** | Python, scikit-learn, NumPy, pandas, Matplotlib, cross-validation, model interpretation |
+| **Machine Learning** | Python, scikit-learn, XGBoost, NumPy, pandas, Matplotlib, Seaborn, Jupyter |
+| **Data & BI** | pandas, Polars, SQL, PostgreSQL, Power BI, data cleaning, data visualization, dashboards |
+| **ML Methods** | Feature engineering, nested & grouped cross-validation, hyperparameter tuning, SHAP, permutation importance, model interpretation |
 | **Languages** | C, C++, Python, JavaScript/TypeScript, SQL, HTML/CSS |
 | **Web** | React, Next.js, Node.js, Express, FastAPI, ORMs |
 | **DevOps & Systems** | Docker, Kubernetes (K3s/K3d), Vagrant, Linux sysadmin, networking |
