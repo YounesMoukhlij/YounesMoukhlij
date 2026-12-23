@@ -1,116 +1,293 @@
-<h1 align="center">Younes Moukhlij</h1>
-
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <b>PhD Student in Materials Physics · Machine Learning for Li-ion Batteries · Software Engineer</b><br/>
-  <i>“Today a Reader, Tomorrow a Leader.”</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Younes%20Moukhlij&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Materials%20Physics%20%C2%B7%20Machine%20Learning%20%C2%B7%20Software%20Engineering&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Younes Moukhlij"/>
 </p>
 
 <p align="center">
-  <a href="https://younesmoukhlij.vercel.app/">Portfolio</a> ·
-  <a href="mailto:younes.moukhlij@usms.ac.ma">Email</a> ·
-  <a href="https://github.com/YounesMoukhlij">GitHub</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=900&color=2C9AB7&center=true&vCenter=true&width=620&lines=PhD+student+in+Materials+Physics;Machine+Learning+for+Li-ion+%26+solid-state+batteries;Software+Engineering+student+at+1337+(42+Network);%E2%80%9CToday+a+Reader%2C+Tomorrow+a+Leader.%E2%80%9D" alt="Typing intro"/>
 </p>
 
----
+<p align="center">
+  <a href="https://younesmoukhlij.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F2027?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:younes.moukhlij@usms.ac.ma"><img src="https://img.shields.io/badge/Email-203A43?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+  <a href="https://1337.ma"><img src="https://img.shields.io/badge/1337-42%20Network-2C5364?style=for-the-badge&logo=42&logoColor=white" alt="1337"/></a>
+  <a href="https://www.usms.ac.ma/"><img src="https://img.shields.io/badge/PhD-USMS-2C9AB7?style=for-the-badge&logo=googlescholar&logoColor=white" alt="USMS"/></a>
+</p>
 
-## About Me
+<p align="center">
+  <a href="#about"><b>About</b></a> &nbsp;•&nbsp;
+  <a href="#education"><b>Education</b></a> &nbsp;•&nbsp;
+  <a href="#research"><b>Research</b></a> &nbsp;•&nbsp;
+  <a href="#talks"><b>Talks</b></a> &nbsp;•&nbsp;
+  <a href="#network42"><b>1337 / 42</b></a> &nbsp;•&nbsp;
+  <a href="#projects"><b>Projects</b></a> &nbsp;•&nbsp;
+  <a href="#skills"><b>Skills</b></a>
+</p>
+
+<br/>
+
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+<a id="about"></a>
+## 🧭 About Me
+
+<table>
+<tr>
+<td width="64%" valign="top">
 
 I am a **PhD student in materials physics** at the Polydisciplinary Faculty of Khouribga, Sultan Moulay Slimane University (USMS), Morocco. My research applies **machine learning to Li-ion and solid-state battery materials**, with a focus on predicting ionic conductivity in solid electrolytes and on using ML rigorously in physics research.
 
-In parallel, I am a **software engineering student at 1337 (42 Network)**. That gives me a second, hands-on training in C/C++, systems, networking, DevOps and full-stack development. I combine the two in my work: physics for the questions, software engineering for the tools that answer them.
+In parallel, I am a **software engineering student at 1337 (42 Network)**. That gives me a second, hands-on training in C/C++, systems, networking, DevOps and full-stack development. I combine the two in my work: **physics for the questions, software engineering for the tools that answer them.**
 
-## Academic Path
+</td>
+<td width="36%" valign="top">
+
+**⚡ Quick facts**
+
+- 🔬 PhD research: ML × battery materials
+- 🔋 Focus: ionic conductivity in solid electrolytes
+- 💻 1337 student since Nov 2023
+- 🧠 Python · scikit-learn · SHAP
+- 🐳 Docker · Kubernetes · Ansible
+- 📍 Morocco
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ EDUCATION ═══════════════════════════ -->
+<a id="education"></a>
+## 🎓 Academic Path
 
 | Period | Program | Institution |
-|---|---|---|
-| 2025 – Present | **PhD in Materials Physics**: Machine Learning for Battery Materials<br/> | LS2ME Laboratory, Polydisciplinary Faculty of Khouribga (FPK), [USMS](https://www.usms.ac.ma/) |
-| Nov 2023 – Present | **Software Engineering**: 42 Network curriculum (Common Core + Advanced Cursus) | [1337 Coding School](https://1337.ma), Morocco |
-| 2022 – 2025 | **Master's Degree, Matter and Radiation**: Physics of Materials | Polydisciplinary Faculty of Khouribga (FPK), USMS |
-| 2019 – 2022 | **Bachelor of Science in Physics** | Polydisciplinary Faculty of Khouribga (FPK), USMS |
+|:---|:---|:---|
+| **2025 – Present** | 🔬 **PhD in Materials Physics**: Machine Learning for Battery Materials | LS2ME Laboratory, Polydisciplinary Faculty of Khouribga (FPK), [USMS](https://www.usms.ac.ma/) |
+| **Nov 2023 – Present** | 💻 **Software Engineering**: 42 Network curriculum (Common Core + Advanced Cursus) | [1337 Coding School](https://1337.ma), Morocco |
+| **2022 – 2025** | ⚛️ **Master's Degree, Matter and Radiation**: Physics of Materials | Polydisciplinary Faculty of Khouribga (FPK), USMS |
+| **2019 – 2022** | 📐 **Bachelor of Science in Physics** | Polydisciplinary Faculty of Khouribga (FPK), USMS |
 
-## Research & PhD Projects
+<!-- ═══════════════════════════ RESEARCH ═══════════════════════════ -->
+<a id="research"></a>
+## 🔬 Research & PhD Projects
 
-- **ML for ionic conductivity of solid electrolytes**: an honest training workflow on the [Liverpool Ionics database](https://doi.org/10.1038/s41524-022-00951-z). It uses grouped nested cross-validation, an Arrhenius (1000/T) feature, a log-scale target and permutation-importance interpretation.
-- **[Moukhlij Batteries Visualization](https://batteryvisualization.vercel.app/)**: interactive Li-ion, Na-ion and solid-state battery science in English and French. It has step-by-step animations, 3D crystal structures, electrode data, voltage curves and electrochemistry tools, all backed by peer-reviewed sources.
-- **[Moukhlij DFT Visualizer](https://moukhlij-dft-visualizer.vercel.app/)**: a web tool for visualizing DFT results *(in progress)*.
-- **Moukhlij Materials Extractor**: a Python package for extracting materials data *(in progress)*.
-- **[Master Matter and Radiation](https://github.com/YounesMoukhlij/Master-Matter-and-Radiation)**: an archive of my Master's coursework, structural analyses and academic projects.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Talks
+### 🔋 ML for Ionic Conductivity
+An honest training workflow on the [Liverpool Ionics database](https://doi.org/10.1038/s41524-022-00951-z): grouped nested cross-validation, an Arrhenius (1000/T) feature, a log-scale target and permutation-importance interpretation.
 
-- **FMENM 2026, 1st Scientific Day (LS2ME), FPK Khouribga, 19 December 2026**
-  *Machine learning in a physics PhD: a reality check.* The talk uses my own earlier training to show common ML pitfalls in physics research and how to fix them.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-## 1337 / 42 Network
+</td>
+<td width="50%" valign="top">
+
+### ⚡ [Batteries Visualization](https://batteryvisualization.vercel.app/)
+Interactive Li-ion, Na-ion and solid-state battery science in English and French: animations, 3D crystal structures, electrode data, voltage curves and electrochemistry tools, backed by peer-reviewed sources.
+
+[![Live](https://img.shields.io/badge/Live%20demo-2C9AB7?style=flat-square&logo=vercel&logoColor=white)](https://batteryvisualization.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 [DFT Visualizer](https://moukhlij-dft-visualizer.vercel.app/)
+A web tool for visualizing DFT results.
+
+[![Live](https://img.shields.io/badge/Live%20demo-2C9AB7?style=flat-square&logo=vercel&logoColor=white)](https://moukhlij-dft-visualizer.vercel.app/) ![WIP](https://img.shields.io/badge/status-in%20progress-orange?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 Materials Extractor
+A Python package for extracting materials data.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![WIP](https://img.shields.io/badge/status-in%20progress-orange?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📚 [Master Matter and Radiation](https://github.com/YounesMoukhlij/Master-Matter-and-Radiation)
+An archive of my Master's coursework, structural analyses and academic projects.
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ TALKS ═══════════════════════════ -->
+<a id="talks"></a>
+## 🎤 Talks
+
+> **Machine learning in a physics PhD: a reality check**
+> 📍 FMENM 2026, 1st Scientific Day (LS2ME), FPK Khouribga · 📅 19 December 2026
+>
+> The talk uses my own earlier training to show common ML pitfalls in physics research and how to fix them.
+
+<!-- ═══════════════════════════ 1337 / 42 ═══════════════════════════ -->
+<a id="network42"></a>
+## 🏫 1337 / 42 Network
 
 **Software engineering student since November 2023.** 1337 is a peer-to-peer, project-based curriculum focused on practical problem solving.
 
+### 🧱 Common Core
+
 <details open>
-<summary><b>Common Core</b></summary>
+<summary><b>⚙️ C Foundations & Algorithms</b></summary>
+<br/>
 
 | Project | Stack | Description |
-|---|---|---|
-| [Libft](https://github.com/YounesMoukhlij/libft) | C | My own C standard library |
-| [get_next_line](https://github.com/YounesMoukhlij/get_next_line) | C | Line reading with static variables |
-| [ft_printf](https://github.com/YounesMoukhlij/ft_printf) | C | A printf reimplementation using variadic functions |
-| [born2beroot](https://github.com/YounesMoukhlij/born2beroot) | Sysadmin | Secure Linux server setup |
-| [minitalk](https://github.com/YounesMoukhlij/minitalk) | C | Client–server communication with UNIX signals |
-| [so_long](https://github.com/YounesMoukhlij/so_long) | C | 2D game |
-| [push_swap](https://github.com/YounesMoukhlij/push_swap) | C | Sorting algorithms and complexity |
-| [Philosophers](https://github.com/YounesMoukhlij/philosophers) | C | Threads, mutexes and processes |
-| [minishell](https://github.com/YounesMoukhlij/minishell) | C | A mini Bash: processes, pipes, file descriptors |
-| [cub3D](https://github.com/YounesMoukhlij/Cub3D_42) | C | A raycasting 3D engine |
-| [NetPractice](https://github.com/YounesMoukhlij/Net-Practice_42) | Networking | TCP/IP addressing, subnets and the OSI model |
-| [CPP Modules](https://github.com/YounesMoukhlij/CPP-Modules_42) | C++ | Object-oriented programming |
-| [Inception](https://github.com/YounesMoukhlij/Inception_42) | Docker | Multi-container infrastructure |
-| [IRC Server](https://github.com/YounesMoukhlij/IRC_42) | C++ | An IRC server built on sockets |
-| [ft_transcendence](https://github.com/YounesMoukhlij/ft_transcendence_42) | Next.js, Node.js, Docker, SQL | A real-time multiplayer ping-pong platform with social features, tournaments and OAuth authentication |
+|:---|:---:|:---|
+| [Libft](https://github.com/YounesMoukhlij/libft) | `C` | My own C standard library |
+| [get_next_line](https://github.com/YounesMoukhlij/get_next_line) | `C` | Line reading with static variables |
+| [ft_printf](https://github.com/YounesMoukhlij/ft_printf) | `C` | A printf reimplementation using variadic functions |
+| [push_swap](https://github.com/YounesMoukhlij/push_swap) | `C` | Sorting algorithms and complexity |
+| [so_long](https://github.com/YounesMoukhlij/so_long) | `C` | 2D game |
+| [cub3D](https://github.com/YounesMoukhlij/Cub3D_42) | `C` | A raycasting 3D engine |
 
 </details>
 
 <details open>
-<summary><b>Advanced Cursus</b></summary>
+<summary><b>🖥️ Unix & Systems</b></summary>
+<br/>
 
-| Domain | Project | Stack | Description |
-|---|---|---|---|
-| AI & Data | [ft_linear_regression](https://github.com/YounesMoukhlij/ft_linear_regression_42) | Python | Linear regression from scratch with gradient descent, predicting car prices |
-| AI & Data | [Piscine Python for Data Science](https://github.com/YounesMoukhlij/42-Python-Piscine) | Python, NumPy, pandas | Python fundamentals through NumPy, pandas, matplotlib and OOP |
-| AI & Data | [Piscine Data Science](https://github.com/YounesMoukhlij/Piscine-Data-Science) | PostgreSQL, Docker, Python | An e-commerce dataset taken through the full pipeline: database, cleaning, analysis and ML *(in progress)* |
-| AI & Data | [Call Me Maybe](https://github.com/YounesMoukhlij/call-me-maybe) | Python, LLM | A small language model turns a request into a valid JSON function call, with invalid tokens blocked |
-| AI & Data | [Multilayer Perceptron](https://github.com/YounesMoukhlij/Multilayer-Perceptron) | Python | A neural network built from scratch *(in progress)* |
-| DevOps | [Inception of Things](https://github.com/YounesMoukhlij/Inception-of-Things) | K3s, K3d, Vagrant, Argo CD | Kubernetes clusters on VMs and Docker, with Ingress and continuous deployment |
-| DevOps | [Cloud-I](https://github.com/YounesMoukhlij/Cloud-I/tree/YounesMoukhlij) | Ansible, Docker, nginx, Let's Encrypt | One-command Ansible deployment of a containerized WordPress stack (MariaDB, Redis, phpMyAdmin) to remote servers, with TLS and a firewall |
-| Full Stack | [red-tetris](https://github.com/YounesMoukhlij/red-tetris) | React, Redux, Node.js, Socket.io | Real-time multiplayer Tetris with rooms and penalty lines *(in progress)* |
+| Project | Stack | Description |
+|:---|:---:|:---|
+| [born2beroot](https://github.com/YounesMoukhlij/born2beroot) | `Sysadmin` | Secure Linux server setup |
+| [minitalk](https://github.com/YounesMoukhlij/minitalk) | `C` | Client–server communication with UNIX signals |
+| [Philosophers](https://github.com/YounesMoukhlij/philosophers) | `C` | Threads, mutexes and processes |
+| [minishell](https://github.com/YounesMoukhlij/minishell) | `C` | A mini Bash: processes, pipes, file descriptors |
 
 </details>
 
-## Other Projects
+<details open>
+<summary><b>🌐 Networking & Infrastructure</b></summary>
+<br/>
 
-**Front End**
-- [Portail Patient](https://github.com/YounesMoukhlij/Portail-Patient) · [demo](https://portailpatient.vercel.app): a responsive Next.js application for managing and viewing a medical follow-up record.
-- [YounDoro](https://github.com/YounesMoukhlij/YounDoro) · [demo](https://youn-doro.vercel.app): a Pomodoro timer with a polished UI, advanced state management and a fully responsive layout.
-- [Younes AI](https://github.com/YounesMoukhlij/younes-ai) · [demo](https://younes-ai.vercel.app): an AI-powered web application that pairs conversational AI with an immersive interface.
+| Project | Stack | Description |
+|:---|:---:|:---|
+| [NetPractice](https://github.com/YounesMoukhlij/Net-Practice_42) | `Networking` | TCP/IP addressing, subnets and the OSI model |
+| [Inception](https://github.com/YounesMoukhlij/Inception_42) | `Docker` | Multi-container infrastructure |
+| [IRC Server](https://github.com/YounesMoukhlij/IRC_42) | `C++` | An IRC server built on sockets |
 
-**Full Stack**
-- [YounAuth](https://github.com/YounesMoukhlij/YounAuth): authentication with React, Node.js/Express and MySQL, including validation and error handling *(in progress)*.
-- [Simple Dashboard](https://github.com/YounesMoukhlij/Simple-Full-Stack-Dashboard): a full-stack dashboard *(in progress)*.
+</details>
 
-**Resources**
-- [Resources](https://github.com/YounesMoukhlij/Ressources): a curated collection of books across several fields.
+<details open>
+<summary><b>🧩 OOP & Web</b></summary>
+<br/>
 
-## Skills
+| Project | Stack | Description |
+|:---|:---:|:---|
+| [CPP Modules](https://github.com/YounesMoukhlij/CPP-Modules_42) | `C++` | Object-oriented programming |
+| [ft_transcendence](https://github.com/YounesMoukhlij/ft_transcendence_42) | `Next.js` `Node.js` `Docker` `SQL` | A real-time multiplayer ping-pong platform with social features, tournaments and OAuth authentication |
+
+</details>
+
+### 🚀 Advanced Cursus
+
+<details open>
+<summary><b>🤖 AI & Data</b></summary>
+<br/>
+
+| Project | Stack | Description |
+|:---|:---:|:---|
+| [ft_linear_regression](https://github.com/YounesMoukhlij/ft_linear_regression_42) | `Python` | Linear regression from scratch with gradient descent, predicting car prices |
+| [Piscine Python for Data Science](https://github.com/YounesMoukhlij/42-Python-Piscine) | `Python` `NumPy` `pandas` | Python fundamentals through NumPy, pandas, matplotlib and OOP |
+| [Piscine Data Science](https://github.com/YounesMoukhlij/Piscine-Data-Science) | `PostgreSQL` `Docker` `Python` | An e-commerce dataset taken through the full pipeline: database, cleaning, analysis and ML ![WIP](https://img.shields.io/badge/-in%20progress-orange?style=flat-square) |
+| [Call Me Maybe](https://github.com/YounesMoukhlij/call-me-maybe) | `Python` `LLM` | A small language model turns a request into a valid JSON function call, with invalid tokens blocked |
+| [Multilayer Perceptron](https://github.com/YounesMoukhlij/Multilayer-Perceptron) | `Python` | A neural network built from scratch ![WIP](https://img.shields.io/badge/-in%20progress-orange?style=flat-square) |
+
+</details>
+
+<details open>
+<summary><b>☁️ DevOps & Cloud</b></summary>
+<br/>
+
+| Project | Stack | Description |
+|:---|:---:|:---|
+| [Inception of Things](https://github.com/YounesMoukhlij/Inception-of-Things) | `K3s` `K3d` `Vagrant` `Argo CD` | Kubernetes clusters on VMs and Docker, with Ingress and continuous deployment |
+| [Cloud-I](https://github.com/YounesMoukhlij/Cloud-I/tree/YounesMoukhlij) | `Ansible` `Docker` `nginx` `Let's Encrypt` | One-command Ansible deployment of a containerized WordPress stack (MariaDB, Redis, phpMyAdmin) to remote servers, with TLS and a firewall |
+
+</details>
+
+<details open>
+<summary><b>🕹️ Full Stack</b></summary>
+<br/>
+
+| Project | Stack | Description |
+|:---|:---:|:---|
+| [red-tetris](https://github.com/YounesMoukhlij/red-tetris) | `React` `Redux` `Node.js` `Socket.io` | Real-time multiplayer Tetris with rooms and penalty lines ![WIP](https://img.shields.io/badge/-in%20progress-orange?style=flat-square) |
+
+</details>
+
+<!-- ═══════════════════════════ OTHER PROJECTS ═══════════════════════════ -->
+<a id="projects"></a>
+## 🛠️ Other Projects
+
+<details open>
+<summary><b>🎨 Front End</b></summary>
+<br/>
+
+| Project | Description | Links |
+|:---|:---|:---:|
+| **Portail Patient** | A responsive Next.js application for managing and viewing a medical follow-up record | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/YounesMoukhlij/Portail-Patient) [![Demo](https://img.shields.io/badge/Demo-2C9AB7?style=flat-square&logo=vercel&logoColor=white)](https://portailpatient.vercel.app) |
+| **YounDoro** | A Pomodoro timer with a polished UI, advanced state management and a fully responsive layout | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/YounesMoukhlij/YounDoro) [![Demo](https://img.shields.io/badge/Demo-2C9AB7?style=flat-square&logo=vercel&logoColor=white)](https://youn-doro.vercel.app) |
+| **Younes AI** | An AI-powered web application that pairs conversational AI with an immersive interface | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/YounesMoukhlij/younes-ai) [![Demo](https://img.shields.io/badge/Demo-2C9AB7?style=flat-square&logo=vercel&logoColor=white)](https://younes-ai.vercel.app) |
+
+</details>
+
+<details open>
+<summary><b>🧱 Full Stack</b></summary>
+<br/>
+
+| Project | Description | Links |
+|:---|:---|:---:|
+| **YounAuth** | Authentication with React, Node.js/Express and MySQL, including validation and error handling ![WIP](https://img.shields.io/badge/-in%20progress-orange?style=flat-square) | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/YounesMoukhlij/YounAuth) |
+| **Simple Dashboard** | A full-stack dashboard ![WIP](https://img.shields.io/badge/-in%20progress-orange?style=flat-square) | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/YounesMoukhlij/Simple-Full-Stack-Dashboard) |
+
+</details>
+
+<details open>
+<summary><b>📚 Resources</b></summary>
+<br/>
+
+| Project | Description | Links |
+|:---|:---|:---:|
+| **Resources** | A curated collection of books across several fields | [![Code](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/YounesMoukhlij/Ressources) |
+
+</details>
+
+<!-- ═══════════════════════════ SKILLS ═══════════════════════════ -->
+<a id="skills"></a>
+## 🧠 Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,sklearn,postgres,mysql,redis&perline=12" alt="Data & ML"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,html,css,bash&perline=12" alt="Languages"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=react,redux,nextjs,nodejs,express,fastapi&perline=12" alt="Web"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,nginx,linux,git,github,vercel&perline=12" alt="DevOps"/>
+</p>
 
 | Area | Tools |
-|---|---|
-| **Research** | Materials physics, solid-state ionics, battery materials, DFT (visualization) |
-| **Machine Learning** | Python, scikit-learn, XGBoost, NumPy, pandas, Matplotlib, Seaborn, Jupyter |
-| **Data & BI** | pandas, Polars, SQL, PostgreSQL, Power BI, data cleaning, data visualization, dashboards |
-| **ML Methods** | Feature engineering, nested & grouped cross-validation, hyperparameter tuning, SHAP, permutation importance, model interpretation |
-| **Languages** | C, C++, Python, JavaScript/TypeScript, SQL, HTML/CSS |
-| **Web** | React, Next.js, Node.js, Express, FastAPI, ORMs |
-| **DevOps & Systems** | Docker, Kubernetes (K3s/K3d), Vagrant, Linux sysadmin, networking |
-| **Soft Skills** | Discipline, continuous learning, problem solving, teamwork, communication, and a bit of humour 🙂 |
+|:---|:---|
+| 🔬 **Research** | Materials physics, solid-state ionics, battery materials, DFT (visualization) |
+| 🤖 **Machine Learning** | Python, scikit-learn, XGBoost, NumPy, pandas, Matplotlib, Seaborn, Jupyter |
+| 📊 **Data & BI** | pandas, Polars, SQL, PostgreSQL, Power BI, data cleaning, data visualization, dashboards |
+| 🧪 **ML Methods** | Feature engineering, nested & grouped cross-validation, hyperparameter tuning, SHAP, permutation importance, model interpretation |
+| 💻 **Languages** | C, C++, Python, JavaScript/TypeScript, SQL, HTML/CSS |
+| 🌐 **Web** | React, Next.js, Node.js, Express, FastAPI, ORMs |
+| ☁️ **DevOps & Systems** | Docker, Kubernetes (K3s/K3d), Ansible, Vagrant, Linux sysadmin, networking |
+| 🤝 **Soft Skills** | Discipline, continuous learning, problem solving, teamwork, communication, and a bit of humour 🙂 |
 
----
+<br/>
 
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <p align="center"><i>Always happy to connect about battery materials, machine learning in science, or software engineering.</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt=""/>
+</p>
