@@ -73,9 +73,10 @@ In parallel, I am a **software engineering student at 1337 (42 Network)**. That 
 
 **Algorithms, AI & Data**
 - [ft_linear_regression](https://github.com/YounesMoukhlij/ft_linear_regression_42): linear regression from scratch with gradient descent, predicting car prices.
-- [Python Piscine for Data Science](https://github.com/YounesMoukhlij/42-Python-Piscine): Python fundamentals, with an introduction to AI and data science.
+- [Piscine Python for Data Science](https://github.com/YounesMoukhlij/42-Python-Piscine): Python fundamentals, with an introduction to AI and data science.
+- [Piscine Data Science](https://github.com/YounesMoukhlij/Piscine-Data-Science): fundamentals 
 - [Call Me Maybe](https://github.com/YounesMoukhlij/call-me-maybe): a small language model turns a request into a function call. The program writes the fixed JSON itself, and the model picks only the function name and values, one token at a time, with every invalid token blocked.
-- **Multilayer Perceptron**: a neural network from scratch *(in progress)*.
+- [Multilayer Perceptron](https://github.com/YounesMoukhlij/Multilayer-Perceptron): a neural network from scratch *(in progress)*.
 
 **DevOps & Network Engineering**
 - [Inception of Things](https://github.com/YounesMoukhlij/Inception-of-Things): Kubernetes with K3s, K3d and Vagrant, including virtual machine provisioning and Ingress.
