@@ -109,13 +109,23 @@ An interactive course on ab initio molecular dynamics in English, French and Ara
 <tr>
 <td width="50%" valign="top">
 
+### 🎲 [Monte Carlo Visualizer](https://younesmoukhlij.github.io/Moukhlij-Monte-Carlo-Visualizer/)
+An interactive course on Monte Carlo methods in English, French and Arabic: 32 chapters from random numbers and MCMC to physics, finance and machine learning, with 33 live figures and tested Python.
+
+[![Live](https://img.shields.io/badge/Live%20demo-2C9AB7?style=flat-square&logo=githubpages&logoColor=white)](https://younesmoukhlij.github.io/Moukhlij-Monte-Carlo-Visualizer/) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
 ### 📄 Materials Extractor
 A Python package for extracting materials data.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![WIP](https://img.shields.io/badge/status-in%20progress-orange?style=flat-square)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 📚 [Master Matter and Radiation](https://github.com/YounesMoukhlij/Master-Matter-and-Radiation)
 An archive of my Master's coursework, structural analyses and academic projects.
