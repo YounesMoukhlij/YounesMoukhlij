@@ -99,15 +99,23 @@ A web tool for visualizing DFT results.
 </td>
 <td width="50%" valign="top">
 
+### ⚛️ [AIMD Visualizer](https://younesmoukhlij.github.io/Moukhlij-AIMD-Visualizer/)
+An interactive course on ab initio molecular dynamics in English, French and Arabic: 20 chapters, 15 live simulations and annotated VASP, Quantum ESPRESSO and CP2K inputs.
+
+[![Live](https://img.shields.io/badge/Live%20demo-2C9AB7?style=flat-square&logo=githubpages&logoColor=white)](https://younesmoukhlij.github.io/Moukhlij-AIMD-Visualizer/) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 📄 Materials Extractor
 A Python package for extracting materials data.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![WIP](https://img.shields.io/badge/status-in%20progress-orange?style=flat-square)
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 📚 [Master Matter and Radiation](https://github.com/YounesMoukhlij/Master-Matter-and-Radiation)
 An archive of my Master's coursework, structural analyses and academic projects.
