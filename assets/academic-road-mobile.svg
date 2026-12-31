@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 660" width="400" height="660" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">Younes Moukhlij's academic path</title><desc id="d">Bachelor in Physics 2019 to 2022, then Master in Matter and Radiation 2022 to 2025. In November 2023 the road forks: Software Engineering at 1337 runs alongside physics, which continues as a PhD in Materials Physics from 2025. Both are ongoing.</desc>
+<clipPath id="c"><rect width="400" height="660" rx="10"/></clipPath><g clip-path="url(#c)">
+<rect width="400" height="660" fill="#0F2027"/>
+<path d="M46 -20C46 60 62 110 62 170S36 260 36 330C36 385 92 365 92 425S92 600 92 760" fill="none" stroke="#DCE7EB" stroke-width="34"/>
+<path d="M46 -20C46 60 62 110 62 170S36 260 36 330S36 600 36 760" fill="none" stroke="#DCE7EB" stroke-width="34"/>
+<path d="M46 -20C46 60 62 110 62 170S36 260 36 330C36 385 92 365 92 425S92 600 92 760" fill="none" stroke="#3A4D56" stroke-width="29"/>
+<path d="M46 -20C46 60 62 110 62 170S36 260 36 330S36 600 36 760" fill="none" stroke="#3A4D56" stroke-width="29"/>
+<path d="M46 -20C46 60 62 110 62 170S36 260 36 330S36 600 36 760" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="18 14"/>
+<path d="M58 366C76 380 92 392 92 425S92 600 92 760" fill="none" stroke="#F2C14E" stroke-width="3" stroke-dasharray="18 14"/>
+<path d="M56 76H136" stroke="#9DB2BB" stroke-width="4"/><circle cx="56" cy="76" r="8" fill="#2C9AB7" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="132" y="22" width="256" height="108" rx="7" fill="#17657F"/><rect x="136" y="26" width="248" height="100" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="150" y="51" font-size="14" font-weight="600" fill="#FFFFFF">2019 – 2022</text>
+<text x="150" y="74" font-size="18" font-weight="700" fill="#FFFFFF">Bachelor of Science</text>
+<text x="150" y="94" font-size="14" fill="#FFFFFF">Physics</text>
+<text x="150" y="114" font-size="14" fill="#FFFFFF">FPK, USMS</text>
+<path d="M59 228H136" stroke="#9DB2BB" stroke-width="4"/><circle cx="59" cy="228" r="8" fill="#2C9AB7" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="132" y="164" width="256" height="128" rx="7" fill="#17657F"/><rect x="136" y="168" width="248" height="120" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="150" y="193" font-size="14" font-weight="600" fill="#FFFFFF">2022 – 2025</text>
+<text x="150" y="216" font-size="18" font-weight="700" fill="#FFFFFF">Master&#x27;s Degree</text>
+<text x="150" y="236" font-size="14" fill="#FFFFFF">Matter and Radiation:</text>
+<text x="150" y="256" font-size="14" fill="#FFFFFF">Physics of Materials</text>
+<text x="150" y="276" font-size="14" fill="#FFFFFF">FPK, USMS</text>
+<path d="M92 414H136" stroke="#9DB2BB" stroke-width="4"/><circle cx="92" cy="414" r="8" fill="#F2C14E" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="132" y="334" width="256" height="128" rx="7" fill="#F2C14E"/><rect x="136" y="338" width="248" height="120" rx="4" fill="none" stroke="#0F2027" stroke-width="2"/>
+<text x="150" y="363" font-size="14" font-weight="600" fill="#0F2027">Nov 2023 – Present</text>
+<text x="150" y="386" font-size="18" font-weight="700" fill="#0F2027">Software Engineering</text>
+<text x="150" y="406" font-size="14" fill="#0F2027">42 Network: Common Core,</text>
+<text x="150" y="426" font-size="14" fill="#0F2027">Advanced Cursus</text>
+<text x="150" y="446" font-size="14" fill="#0F2027">1337 Coding School</text>
+<path d="M36 568H136" stroke="#9DB2BB" stroke-width="4"/><circle cx="36" cy="568" r="8" fill="#2C9AB7" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="132" y="504" width="256" height="128" rx="7" fill="#17657F"/><rect x="136" y="508" width="248" height="120" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="150" y="533" font-size="14" font-weight="600" fill="#FFFFFF">2025 – Present</text>
+<text x="150" y="556" font-size="18" font-weight="700" fill="#FFFFFF">PhD in Materials Physics</text>
+<text x="150" y="576" font-size="14" fill="#FFFFFF">Machine Learning for</text>
+<text x="150" y="596" font-size="14" fill="#FFFFFF">Battery Materials</text>
+<text x="150" y="616" font-size="14" fill="#FFFFFF">LS2ME Laboratory, FPK, USMS</text>
+</g></svg>

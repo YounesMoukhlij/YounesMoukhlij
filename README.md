@@ -60,12 +60,23 @@ In parallel, I am a **software engineering student at 1337 (42 Network)**. That 
 <a id="education"></a>
 ## 🎓 Academic Path
 
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/academic-road-mobile.svg"/>
+  <img src="assets/academic-road.svg" width="100%" alt="Road map of my academic path: Bachelor of Science in Physics (2019 to 2022), Master's Degree in Matter and Radiation (2022 to 2025), then two parallel roads: Software Engineering at 1337 (since November 2023) and a PhD in Materials Physics (since 2025)"/>
+</picture>
+
+<details>
+<summary><b>Details and links</b></summary>
+<br/>
+
 | Period | Program | Institution |
 |:---|:---|:---|
 | **2025 – Present** | 🔬 **PhD in Materials Physics**: Machine Learning for Battery Materials | LS2ME Laboratory, Polydisciplinary Faculty of Khouribga (FPK), [USMS](https://www.usms.ac.ma/) |
 | **Nov 2023 – Present** | 💻 **Software Engineering**: 42 Network curriculum (Common Core + Advanced Cursus) | [1337 Coding School](https://1337.ma), Morocco |
 | **2022 – 2025** | ⚛️ **Master's Degree, Matter and Radiation**: Physics of Materials | Polydisciplinary Faculty of Khouribga (FPK), USMS |
 | **2019 – 2022** | 📐 **Bachelor of Science in Physics** | Polydisciplinary Faculty of Khouribga (FPK), USMS |
+
+</details>
 
 <!-- ═══════════════════════════ RESEARCH ═══════════════════════════ -->
 <a id="research"></a>
