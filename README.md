@@ -151,6 +151,8 @@ An archive of my Master's coursework, structural analyses and academic projects.
 
 **Practical Work of Density Functional Theory: From Theory to Simulation**
 <br/>
+🧑‍🔬 **Teaching Assistant** (PhD student)
+<br/>
 📍 Polydisciplinary Faculty of Khouribga (FPK), USMS · 🎓 Master's students (MME & MCMAN) · 📅 2025/2026
 
 Hands-on sessions in which students run their own DFT calculations with Quantum ESPRESSO, from installing the software to analysing the results.
