@@ -273,6 +273,7 @@ An archive of my Master's coursework, structural analyses and academic projects.
 | Project | Description | Links |
 |:---|:---|:---:|
 | **Resources** | A curated collection of books across several fields | [![Code](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/YounesMoukhlij/Ressources) |
+| **Data Structures & Algorithms** | Searching, sorting, string and linked-list practice in Python, with a merge sort in C ![WIP](https://img.shields.io/badge/-in%20progress-orange?style=flat-square) | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/YounesMoukhlij/Data-Structures-Algorithms) |
 
 </details>
 
