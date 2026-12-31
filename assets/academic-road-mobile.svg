@@ -1,38 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 660" width="400" height="660" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
-<title id="t">Younes Moukhlij's academic path</title><desc id="d">Bachelor in Physics 2019 to 2022, then Master in Matter and Radiation 2022 to 2025. In November 2023 the road forks: Software Engineering at 1337 runs alongside physics, which continues as a PhD in Materials Physics from 2025. Both are ongoing.</desc>
-<clipPath id="c"><rect width="400" height="660" rx="10"/></clipPath><g clip-path="url(#c)">
-<rect width="400" height="660" fill="#0F2027"/>
-<path d="M46 -20C46 60 62 110 62 170S36 260 36 330C36 385 92 365 92 425S92 600 92 760" fill="none" stroke="#DCE7EB" stroke-width="34"/>
-<path d="M46 -20C46 60 62 110 62 170S36 260 36 330S36 600 36 760" fill="none" stroke="#DCE7EB" stroke-width="34"/>
-<path d="M46 -20C46 60 62 110 62 170S36 260 36 330C36 385 92 365 92 425S92 600 92 760" fill="none" stroke="#3A4D56" stroke-width="29"/>
-<path d="M46 -20C46 60 62 110 62 170S36 260 36 330S36 600 36 760" fill="none" stroke="#3A4D56" stroke-width="29"/>
-<path d="M46 -20C46 60 62 110 62 170S36 260 36 330S36 600 36 760" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="18 14"/>
-<path d="M58 366C76 380 92 392 92 425S92 600 92 760" fill="none" stroke="#F2C14E" stroke-width="3" stroke-dasharray="18 14"/>
-<path d="M56 76H136" stroke="#9DB2BB" stroke-width="4"/><circle cx="56" cy="76" r="8" fill="#2C9AB7" stroke="#FFFFFF" stroke-width="3"/>
-<rect x="132" y="22" width="256" height="108" rx="7" fill="#17657F"/><rect x="136" y="26" width="248" height="100" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
-<text x="150" y="51" font-size="14" font-weight="600" fill="#FFFFFF">2019 – 2022</text>
-<text x="150" y="74" font-size="18" font-weight="700" fill="#FFFFFF">Bachelor of Science</text>
-<text x="150" y="94" font-size="14" fill="#FFFFFF">Physics</text>
-<text x="150" y="114" font-size="14" fill="#FFFFFF">FPK, USMS</text>
-<path d="M59 228H136" stroke="#9DB2BB" stroke-width="4"/><circle cx="59" cy="228" r="8" fill="#2C9AB7" stroke="#FFFFFF" stroke-width="3"/>
-<rect x="132" y="164" width="256" height="128" rx="7" fill="#17657F"/><rect x="136" y="168" width="248" height="120" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
-<text x="150" y="193" font-size="14" font-weight="600" fill="#FFFFFF">2022 – 2025</text>
-<text x="150" y="216" font-size="18" font-weight="700" fill="#FFFFFF">Master&#x27;s Degree</text>
-<text x="150" y="236" font-size="14" fill="#FFFFFF">Matter and Radiation:</text>
-<text x="150" y="256" font-size="14" fill="#FFFFFF">Physics of Materials</text>
-<text x="150" y="276" font-size="14" fill="#FFFFFF">FPK, USMS</text>
-<path d="M92 414H136" stroke="#9DB2BB" stroke-width="4"/><circle cx="92" cy="414" r="8" fill="#F2C14E" stroke="#FFFFFF" stroke-width="3"/>
-<rect x="132" y="334" width="256" height="128" rx="7" fill="#F2C14E"/><rect x="136" y="338" width="248" height="120" rx="4" fill="none" stroke="#0F2027" stroke-width="2"/>
-<text x="150" y="363" font-size="14" font-weight="600" fill="#0F2027">Nov 2023 – Present</text>
-<text x="150" y="386" font-size="18" font-weight="700" fill="#0F2027">Software Engineering</text>
-<text x="150" y="406" font-size="14" fill="#0F2027">42 Network: Common Core,</text>
-<text x="150" y="426" font-size="14" fill="#0F2027">Advanced Cursus</text>
-<text x="150" y="446" font-size="14" fill="#0F2027">1337 Coding School</text>
-<path d="M36 568H136" stroke="#9DB2BB" stroke-width="4"/><circle cx="36" cy="568" r="8" fill="#2C9AB7" stroke="#FFFFFF" stroke-width="3"/>
-<rect x="132" y="504" width="256" height="128" rx="7" fill="#17657F"/><rect x="136" y="508" width="248" height="120" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
-<text x="150" y="533" font-size="14" font-weight="600" fill="#FFFFFF">2025 – Present</text>
-<text x="150" y="556" font-size="18" font-weight="700" fill="#FFFFFF">PhD in Materials Physics</text>
-<text x="150" y="576" font-size="14" fill="#FFFFFF">Machine Learning for</text>
-<text x="150" y="596" font-size="14" fill="#FFFFFF">Battery Materials</text>
-<text x="150" y="616" font-size="14" fill="#FFFFFF">LS2ME Laboratory, FPK, USMS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 680" width="400" height="680" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">Younes Moukhlij's academic path</title><desc id="d">Bachelor in Physics 2019 to 2022, then Master in Matter and Radiation 2022 to 2025. In November 2023 the road divides: Software Engineering at 1337 runs alongside physics, which continues as a PhD in Materials Physics from 2025. Both are ongoing.</desc>
+<style>@keyframes k0{from{stroke-dashoffset:510}to{stroke-dashoffset:170}}.k0{stroke-dasharray:170 170;animation:k0 2.8s linear -0.0s infinite}@keyframes k1{from{stroke-dashoffset:450}to{stroke-dashoffset:110}}.k1{stroke-dasharray:110 230;animation:k1 2.8s linear -0.0s infinite}@keyframes k2{from{stroke-dashoffset:395}to{stroke-dashoffset:55}}.k2{stroke-dasharray:55 285;animation:k2 2.8s linear -0.0s infinite}@keyframes k3{from{stroke-dashoffset:356}to{stroke-dashoffset:16}}.k3{stroke-dasharray:16 324;animation:k3 2.8s linear -0.0s infinite}@keyframes k4{from{stroke-dashoffset:350}to{stroke-dashoffset:10}}.k4{stroke-dasharray:10 330;animation:k4 2.8s linear -0.0s infinite}@keyframes n0{0%{opacity:.9;transform:scale(.8)}45%,100%{opacity:0;transform:scale(2)}}.n0{animation:n0 2.8s ease-out -2.34s infinite;transform-box:fill-box;transform-origin:center}@keyframes n1{0%{opacity:.9;transform:scale(.8)}45%,100%{opacity:0;transform:scale(2)}}.n1{animation:n1 2.8s ease-out -1.19s infinite;transform-box:fill-box;transform-origin:center}@keyframes n2{0%{opacity:.9;transform:scale(.8)}45%,100%{opacity:0;transform:scale(2)}}.n2{animation:n2 2.8s ease-out -2.08s infinite;transform-box:fill-box;transform-origin:center}@keyframes n3{0%{opacity:.9;transform:scale(.8)}45%,100%{opacity:0;transform:scale(2)}}.n3{animation:n3 2.8s ease-out -0.99s infinite;transform-box:fill-box;transform-origin:center}@media (prefers-reduced-motion:reduce){.t,.r{animation:none!important;visibility:hidden}}</style>
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F2027"/><stop offset=".07" stop-color="#0F2027" stop-opacity="0"/><stop offset=".93" stop-color="#0F2027" stop-opacity="0"/><stop offset="1" stop-color="#0F2027"/></linearGradient><clipPath id="k"><rect x="66" y="300" width="400" height="680"/></clipPath><clipPath id="c"><rect width="400" height="680" rx="8"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="400" height="680" fill="#0F2027"/>
+<path d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(6 3)"/>
+<path d="M40 -10L40 300L40 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(6 3)"/>
+<path d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(5 2.5)"/>
+<path d="M40 -10L40 300L40 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(5 2.5)"/>
+<path d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(4 2)"/>
+<path d="M40 -10L40 300L40 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(4 2)"/>
+<path d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(3 1.5)"/>
+<path d="M40 -10L40 300L40 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(3 1.5)"/>
+<path d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(2 1)"/>
+<path d="M40 -10L40 300L40 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(2 1)"/>
+<path d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(1 0.5)"/>
+<path d="M40 -10L40 300L40 690" fill="none" stroke="#050C0F" stroke-width="34" transform="translate(1 0.5)"/>
+<path d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#A9BDC6" stroke-width="34" />
+<path d="M40 -10L40 300L40 690" fill="none" stroke="#A9BDC6" stroke-width="34" />
+<path d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#273840" stroke-width="31" />
+<path d="M40 -10L40 300L40 690" fill="none" stroke="#273840" stroke-width="31" />
+<path d="M40 -10L40 300L40 690" fill="none" stroke="#A9BDC6" stroke-width="1.5" stroke-dasharray="14 14" opacity=".75"/>
+<path d="M66 340C84 352 98 364 98 392L98 690" fill="none" stroke="#A9BDC6" stroke-width="1.5" stroke-dasharray="14 14" opacity=".75"/>
+<g clip-path='url(#k)'><g transform="translate(8 0)"><path class="k0 t" d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#E3B25A" stroke-width="2.5" opacity="0.22"/><path class="k1 t" d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#E3B25A" stroke-width="3" opacity="0.4"/><path class="k2 t" d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#E3B25A" stroke-width="3.5" opacity="1" stroke-linecap='round'/><path class="k3 t" d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#E3B25A" stroke-width="12" opacity="0.18" stroke-linecap='round'/><path class="k4 t" d="M40 -10L40 300C40 350 98 340 98 392L98 690" fill="none" stroke="#E3B25A" stroke-width="7" opacity="0.35" stroke-linecap='round'/></g></g>
+<g><g transform="translate(8 0)"><path class="k0 t" d="M40 -10L40 300L40 690" fill="none" stroke="#5CC4DE" stroke-width="2.5" opacity="0.22"/><path class="k1 t" d="M40 -10L40 300L40 690" fill="none" stroke="#5CC4DE" stroke-width="3" opacity="0.4"/><path class="k2 t" d="M40 -10L40 300L40 690" fill="none" stroke="#5CC4DE" stroke-width="3.5" opacity="1" stroke-linecap='round'/><path class="k3 t" d="M40 -10L40 300L40 690" fill="none" stroke="#5CC4DE" stroke-width="12" opacity="0.18" stroke-linecap='round'/><path class="k4 t" d="M40 -10L40 300L40 690" fill="none" stroke="#5CC4DE" stroke-width="7" opacity="0.35" stroke-linecap='round'/></g></g>
+<rect width="400" height="680" fill="url(#f)"/><path d="M40 46H140M140 34V124" fill="none" stroke="#5CC4DE" stroke-width="2"/>
+<circle class="n0 r" cx="40" cy="46" r="11" fill="none" stroke="#5CC4DE" stroke-width="2" opacity="0"/><circle cx="40" cy="46" r="6" fill="#0F2027" stroke="#5CC4DE" stroke-width="3"/>
+<text x="154" y="46" font-size="14" font-weight="600" fill="#5CC4DE">2019 – 2022</text>
+<text x="154" y="71" font-size="19" font-weight="700" fill="#FFFFFF">Bachelor of Science</text>
+<text x="154" y="94" font-size="14" fill="#B9CAD2">Physics</text>
+<text x="154" y="114" font-size="14" fill="#B9CAD2">FPK, USMS</text>
+<path d="M40 186H140M140 174V284" fill="none" stroke="#5CC4DE" stroke-width="2"/>
+<circle class="n1 r" cx="40" cy="186" r="11" fill="none" stroke="#5CC4DE" stroke-width="2" opacity="0"/><circle cx="40" cy="186" r="6" fill="#0F2027" stroke="#5CC4DE" stroke-width="3"/>
+<text x="154" y="186" font-size="14" font-weight="600" fill="#5CC4DE">2022 – 2025</text>
+<text x="154" y="211" font-size="19" font-weight="700" fill="#FFFFFF">Master&#x27;s Degree</text>
+<text x="154" y="234" font-size="14" fill="#B9CAD2">Matter and Radiation</text>
+<text x="154" y="254" font-size="14" fill="#B9CAD2">Physics of Materials</text>
+<text x="154" y="274" font-size="14" fill="#B9CAD2">FPK, USMS</text>
+<path d="M98 396H140M140 384V494" fill="none" stroke="#E3B25A" stroke-width="2"/>
+<circle class="n2 r" cx="98" cy="396" r="11" fill="none" stroke="#E3B25A" stroke-width="2" opacity="0"/><circle cx="98" cy="396" r="6" fill="#0F2027" stroke="#E3B25A" stroke-width="3"/>
+<text x="154" y="396" font-size="14" font-weight="600" fill="#E3B25A">Nov 2023 – Present</text>
+<text x="154" y="421" font-size="19" font-weight="700" fill="#FFFFFF">Software Engineering</text>
+<text x="154" y="444" font-size="14" fill="#B9CAD2">42 Network: Common Core</text>
+<text x="154" y="464" font-size="14" fill="#B9CAD2">and Advanced Cursus</text>
+<text x="154" y="484" font-size="14" fill="#B9CAD2">1337 Coding School</text>
+<path d="M40 548H140M140 536V646" fill="none" stroke="#5CC4DE" stroke-width="2"/>
+<circle class="n3 r" cx="40" cy="548" r="11" fill="none" stroke="#5CC4DE" stroke-width="2" opacity="0"/><circle cx="40" cy="548" r="6" fill="#0F2027" stroke="#5CC4DE" stroke-width="3"/>
+<text x="154" y="548" font-size="14" font-weight="600" fill="#5CC4DE">2025 – Present</text>
+<text x="154" y="573" font-size="19" font-weight="700" fill="#FFFFFF">PhD in Materials Physics</text>
+<text x="154" y="596" font-size="14" fill="#B9CAD2">Machine Learning for</text>
+<text x="154" y="616" font-size="14" fill="#B9CAD2">Battery Materials</text>
+<text x="154" y="636" font-size="14" fill="#B9CAD2">LS2ME Laboratory, FPK, USMS</text>
 </g></svg>
