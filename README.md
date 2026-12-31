@@ -247,6 +247,7 @@ Hands-on sessions in which students run their own DFT calculations with Quantum 
 | [ft_linear_regression](https://github.com/YounesMoukhlij/ft_linear_regression_42) | `Python` | Linear regression from scratch with gradient descent, predicting car prices |
 | [Piscine Python for Data Science](https://github.com/YounesMoukhlij/42-Python-Piscine) | `Python` `NumPy` `pandas` | Python fundamentals through NumPy, pandas, matplotlib and OOP |
 | [Piscine Data Science](https://github.com/YounesMoukhlij/Piscine-Data-Science) | `PostgreSQL` `Docker` `Python` | An e-commerce dataset taken through the full pipeline: database, cleaning, analysis and ML ![WIP](https://img.shields.io/badge/-in%20progress-orange?style=flat-square) |
+| [Piscine Python-Django](https://github.com/YounesMoukhlij/42-Piscine-Django-) | `Python` `Django` `HTML/CSS` `JavaScript` | An intensive web development piscine, from HTML, CSS and Python fundamentals towards Django ![WIP](https://img.shields.io/badge/-in%20progress-orange?style=flat-square) |
 | [Call Me Maybe](https://github.com/YounesMoukhlij/call-me-maybe) | `Python` `LLM` | A small language model turns a request into a valid JSON function call, with invalid tokens blocked |
 | [Multilayer Perceptron](https://github.com/YounesMoukhlij/Multilayer-Perceptron) | `Python` | A neural network built from scratch ![WIP](https://img.shields.io/badge/-in%20progress-orange?style=flat-square) |
 
