@@ -19,6 +19,7 @@
   <a href="#education"><b>Education</b></a> &nbsp;•&nbsp;
   <a href="#research"><b>Research</b></a> &nbsp;•&nbsp;
   <a href="#talks"><b>Talks</b></a> &nbsp;•&nbsp;
+  <a href="#teaching"><b>Teaching</b></a> &nbsp;•&nbsp;
   <a href="#network42"><b>1337 / 42</b></a> &nbsp;•&nbsp;
   <a href="#projects"><b>Projects</b></a> &nbsp;•&nbsp;
   <a href="#self-learning"><b>Self Learning</b></a> &nbsp;•&nbsp;
@@ -143,6 +144,25 @@ An archive of my Master's coursework, structural analyses and academic projects.
 > 📍 FMENM 2026, 1st Scientific Day (LS2ME), FPK Khouribga · 📅 19 December 2026
 >
 > The talk uses my own earlier training to show common ML pitfalls in physics research and how to fix them.
+
+<!-- ═══════════════════════════ TEACHING ═══════════════════════════ -->
+<a id="teaching"></a>
+## 👨‍🏫 Teaching Experience
+
+**Practical Work of Density Functional Theory: From Theory to Simulation**
+<br/>
+📍 Polydisciplinary Faculty of Khouribga (FPK), USMS · 🎓 Master's students (MME & MCMAN) · 📅 2025/2026
+
+Hands-on sessions in which students run their own DFT calculations with Quantum ESPRESSO, from installing the software to analysing the results.
+
+| Session | Topic | What students do |
+|:---|:---|:---|
+| **Setup** | 🐧 Working environment | Install Ubuntu in a virtual machine, then Quantum ESPRESSO and XCrySDen |
+| **TP 1** | 🎯 Convergence & relaxation | Converge the cutoff energy and k-points for graphene, then run relax and vc-relax calculations |
+| **TP 2** | 📈 Electronic structure | Compute the band structure, DOS and projected DOS of graphene |
+| **TP 3** | ⚛️ Charge density & bonding | Map the charge density of graphene and the electron localization function (ELF) of lithium and silicon |
+
+![Quantum ESPRESSO](https://img.shields.io/badge/Quantum%20ESPRESSO-2C5364?style=flat-square) ![XCrySDen](https://img.shields.io/badge/XCrySDen-203A43?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Gnuplot](https://img.shields.io/badge/Gnuplot-2C9AB7?style=flat-square) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 
 <!-- ═══════════════════════════ 1337 / 42 ═══════════════════════════ -->
 <a id="network42"></a>
