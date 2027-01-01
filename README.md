@@ -374,7 +374,7 @@ Hands-on sessions in which students run their own DFT calculations with Quantum 
 
 | Recently updated | Language | Description | Updated |
 |:---|:---:|:---|:---:|
-| [MoukhlijMatExtract](https://github.com/YounesMoukhlij/MoukhlijMatExtract) | `Python` | Extract, rank and classify data from scientific papers (activation energies, conductivities, diffusion… | Dec&nbsp;2026 |
+| [MoukhlijMatExtract](https://github.com/YounesMoukhlij/MoukhlijMatExtract) | `Python` | Extract, rank and classify data from scientific papers (activation energies, conductivities, diffusion… | Jan&nbsp;2027 |
 | [MoukhlijMatExtractWebSite](https://github.com/YounesMoukhlij/MoukhlijMatExtractWebSite) | `TypeScript` | Website of MoukhlijMatExtract (MME): how it works, validation, install guide and docs. Software… | Dec&nbsp;2026 |
 | [neetcode-gpt](https://github.com/YounesMoukhlij/neetcode-gpt) | `Python` | GPT built from scratch — assembled from my NeetCode ML course submissions | Dec&nbsp;2026 |
 | [42-Python-Piscine](https://github.com/YounesMoukhlij/42-Python-Piscine) | `Python` | five modules (0 to 4) that go from Python syntax to NumPy image processing, pandas and matplotlib data… | Dec&nbsp;2026 |
